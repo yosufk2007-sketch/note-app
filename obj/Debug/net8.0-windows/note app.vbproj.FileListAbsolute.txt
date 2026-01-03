@@ -1,0 +1,21 @@
+C:\Users\HP\source\repos\note app\note app\bin\Debug\net8.0-windows\note app.exe
+C:\Users\HP\source\repos\note app\note app\bin\Debug\net8.0-windows\note app.deps.json
+C:\Users\HP\source\repos\note app\note app\bin\Debug\net8.0-windows\note app.runtimeconfig.json
+C:\Users\HP\source\repos\note app\note app\bin\Debug\net8.0-windows\note app.dll
+C:\Users\HP\source\repos\note app\note app\bin\Debug\net8.0-windows\note app.pdb
+C:\Users\HP\source\repos\note app\note app\obj\Debug\net8.0-windows\note_app.Form1.resources
+C:\Users\HP\source\repos\note app\note app\obj\Debug\net8.0-windows\note app.vbproj.GenerateResource.cache
+C:\Users\HP\source\repos\note app\note app\obj\Debug\net8.0-windows\note app.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\HP\source\repos\note app\note app\obj\Debug\net8.0-windows\note app.AssemblyInfoInputs.cache
+C:\Users\HP\source\repos\note app\note app\obj\Debug\net8.0-windows\note app.AssemblyInfo.vb
+C:\Users\HP\source\repos\note app\note app\obj\Debug\net8.0-windows\note app.vbproj.CoreCompileInputs.cache
+C:\Users\HP\source\repos\note app\note app\obj\Debug\net8.0-windows\note app.dll
+C:\Users\HP\source\repos\note app\note app\obj\Debug\net8.0-windows\refint\note app.dll
+C:\Users\HP\source\repos\note app\note app\obj\Debug\net8.0-windows\note app.pdb
+C:\Users\HP\source\repos\note app\note app\obj\Debug\net8.0-windows\note app.genruntimeconfig.cache
+C:\Users\HP\source\repos\note app\note app\obj\Debug\net8.0-windows\ref\note app.dll
+C:\Users\HP\source\repos\note app\note app\obj\Debug\net8.0-windows\note_app.AboutBox1.resources
+C:\Users\HP\source\repos\note app\note app\obj\Debug\net8.0-windows\note_app.Resources.resources
+C:\Users\HP\source\repos\note app\note app\bin\Debug\net8.0-windows\NHunspell.dll
+C:\Users\HP\source\repos\note app\note app\obj\Debug\net8.0-windows\note app.vbproj.AssemblyReference.cache
+C:\Users\HP\source\repos\note app\note app\obj\Debug\net8.0-windows\note app.vbproj.Up2Date
